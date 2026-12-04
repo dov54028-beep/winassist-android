@@ -28,6 +28,10 @@ MVP hiện có ba tuỳ chọn trong phần Settings:
 
 Âm thanh vẫn đi qua ALSA hoặc PulseAudio hiện có của Winlator; có thể điều chỉnh latency trong cấu hình audio.
 
+### TalkBack-first
+
+Khi Android TalkBack bật touch exploration, WinAssist tự ưu tiên TalkBack và không bật gesture controller riêng của WinAssist. Vùng giả lập được đánh dấu là accessibility view và cập nhật nhãn theo cửa sổ Windows đang hoạt động để TalkBack có thể tập trung vào phiên giả lập. Hiện XServer vẽ ứng dụng qua `GLSurfaceView`, vì vậy TalkBack chưa thể tự đọc từng nút Windows/Chrome bên trong canvas; việc đó cần một accessibility bridge ánh xạ cây cửa sổ/control của Wine sang Android `AccessibilityNodeProvider` ở bước tiếp theo.
+
 Đây là source MVP, chưa phải APK đã kiểm thử trên thiết bị Android 10. Build local trong môi trường phát triển cần Android SDK/NDK phù hợp.
 
 # Installation
