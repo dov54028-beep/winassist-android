@@ -14,13 +14,25 @@
 	</a>
 </p>
 
-# Winlator
+# WinAssist Android
 
-Winlator is an Android application that lets you to run Windows (x86_64) applications with Wine and Box86/Box64.
+WinAssist Android là nhánh fork từ Winlator, dùng Wine và Box86/Box64 để chạy ứng dụng Windows `.exe` trên Android. Dự án không nhúng Windows ISO, DLL hay file hệ thống Windows không rõ nguồn.
+
+## MVP `winassist-mvp`
+
+MVP hiện có ba tuỳ chọn trong phần Settings:
+
+- **Cử chỉ WinAssist**: vuốt lên gửi Arrow Up, vuốt xuống gửi Arrow Down, chạm hai lần gửi Enter. Khi bật, lớp touchpad chuyển sang điều khiển bàn phím hỗ trợ thay vì chuột cảm ứng.
+- **Desktop ảo**: dùng desktop Wine `nogui` và ẩn desktop window để hạn chế hiển thị, nhưng vẫn giữ message loop cho ứng dụng GUI.
+- **NVDA experimental**: chỉ là cờ chuẩn bị đường tích hợp/thử nghiệm (`WINASSIST_NVDA_EXPERIMENTAL=1`), chưa khẳng định NVDA hoạt động hoàn chỉnh trong Wine.
+
+Âm thanh vẫn đi qua ALSA hoặc PulseAudio hiện có của Winlator; có thể điều chỉnh latency trong cấu hình audio.
+
+Đây là source MVP, chưa phải APK đã kiểm thử trên thiết bị Android 10. Build local trong môi trường phát triển cần Android SDK/NDK phù hợp.
 
 # Installation
 
-1. Download and install the APK (Winlator_11.2.apk) from [GitHub Releases](https://github.com/brunodev85/winlator/releases)
+1. APK phát hành sẽ được cung cấp tại [GitHub Releases của WinAssist Android](https://github.com/dov54028-beep/winassist-android/releases) sau khi có build và kiểm thử thiết bị.
 2. Launch the app and wait for the installation process to finish
 
 ----
