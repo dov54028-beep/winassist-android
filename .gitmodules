@@ -1,6 +1,6 @@
 [submodule "app"]
 	path = app
-	url = https://github.com/brunodev85/winlator-app
+	url = https://github.com/dov54028-beep/winassist-app
 	branch = main
 [submodule "vortek"]
 	path = vortek
